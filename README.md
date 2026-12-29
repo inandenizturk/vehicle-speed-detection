@@ -24,3 +24,6 @@ The demo used the free "Busy Avenue in Las Vegas" clip from [Mixkit](https://mix
 - The pixel-to-metre scale is a single constant, so perspective is ignored (distant cars appear slower).
 - The demo video may be sped up, which inflates absolute speeds.
 - Planned: perspective correction with a homography, calibrated with known road markings.
+## Files
+- `video_oku.py`: Turkish variable names
+- `speed_detection.py`: same code with English variable names
